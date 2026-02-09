@@ -1,0 +1,41 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-burger",
+      "description": "Juicy gourmet burger with fresh ingredients",
+      "imageUrl": "https://picsum.photos/seed/hamburguer-conejo/1200/800",
+      "imageHint": "burger delicious"
+    },
+    {
+      "id": "classic-burger",
+      "description": "The Signature Conejote Burger",
+      "imageUrl": "https://picsum.photos/seed/burger2/600/400",
+      "imageHint": "cheeseburger"
+    },
+    {
+      "id": "beef-empanada",
+      "description": "Traditional crispy beef empanada",
+      "imageUrl": "https://picsum.photos/seed/empanada-beef/600/400",
+      "imageHint": "empanada meat"
+    },
+    {
+      "id": "cheese-empanada",
+      "description": "Melty cheese and onion empanada",
+      "imageUrl": "https://picsum.photos/seed/empanada-cheese/600/400",
+      "imageHint": "empanada cheese"
+    },
+    {
+      "id": "spicy-burger",
+      "description": "Hot and spicy jalapeno burger",
+      "imageUrl": "https://picsum.photos/seed/burger-spicy/600/400",
+      "imageHint": "spicy burger"
+    },
+    {
+      "id": "veggie-burger",
+      "description": "Hearty plant-based burger",
+      "imageUrl": "https://picsum.photos/seed/burger-veggie/600/400",
+      "imageHint": "veggie burger"
+    }
+  ]
+}
